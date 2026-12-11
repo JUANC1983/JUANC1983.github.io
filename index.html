@@ -101,7 +101,13 @@
       "@id": "https://juanc1983.github.io/#juan",
       "name": "Juan Camilo Montenegro",
       "jobTitle": "Fundador de OPS-X",
-      "description": "Más de 10 años liderando operaciones y ventas. Especialista en automatización empresarial, agentes e inteligencia artificial aplicada."
+      "description": "Más de 10 años liderando operaciones y ventas. Especialista en automatización empresarial, agentes e inteligencia artificial aplicada.",
+      "sameAs": [
+        "https://www.linkedin.com/in/juan-camilo-montenegro/"
+      ],
+      "worksFor": {
+        "@id": "https://juanc1983.github.io/#opsx"
+      }
     },
     {
       "@type": "WebSite",
@@ -646,6 +652,29 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .rv{opacity:1;transform:none}
 }
+/* Captura real, testimonios y móvil compacto */
+.shot{grid-column:1/-1;margin:8px 0 0}
+.case:has(.shot) .visual{position:static}
+.shot-frame{border:1px solid var(--line-2);border-radius:var(--r-m);overflow:hidden;background:#F5F6F3;box-shadow:0 24px 60px -30px rgba(0,0,0,.7)}
+.shot-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#E9ECE6;border-bottom:1px solid #D9DDD5}
+.shot-bar i{width:9px;height:9px;border-radius:50%;background:#C9CEC4}
+.shot-bar span{margin-left:8px;font-size:.75rem;color:#5B6470}
+.shot img{display:block;width:100%;height:auto}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
+.quote{margin:0;border-left:2px solid var(--blue);padding:4px 0 4px 18px}
+.quote p{font-size:1.125rem;line-height:1.5;color:var(--text);margin:0 0 10px}
+.quote footer{color:var(--muted);font-size:.875rem;background:none;border:0;padding:0}
+.trust-note{margin-top:22px;color:var(--muted);font-size:.9375rem}
+.swipe-hint{display:none}
+@media (max-width:520px){
+  .pipe,.offers{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .pipe::-webkit-scrollbar,.offers::-webkit-scrollbar{display:none}
+  .pipe li{flex:0 0 84%;scroll-snap-align:start}
+  .offers{border:0;background:none;border-radius:0;overflow-x:auto}
+  .offer{flex:0 0 86%;scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--r-l);background:var(--panel)}
+  .offer+.offer{border-top:1px solid var(--line);border-left:1px solid var(--line)}
+  .swipe-hint{display:block;font-size:.8125rem;color:var(--dim);margin:10px 0 0}
+}
 </style>
 </head>
 <body class="no-js">
@@ -778,6 +807,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
       <li><h3>Ejecuta y verifica</h3><p>Agenda, registra o notifica, y confirma que de verdad quedó hecho antes de darlo por cerrado.</p>
         <div class="ex-card code"><i class="y"></i>cita creada 4:00 p. m.<br><i class="y"></i>leída de vuelta en agenda<br><i class="y"></i>confirmación enviada</div></li>
     </ol>
+    <p class="swipe-hint">Desliza para ver los cuatro pasos.</p>
     <div class="split rv">
       <div class="out ok"><h3>Lo rutinario se cierra solo</h3><p>Queda registrado con su evidencia. No tienes que revisarlo, aunque puedes hacerlo cuando quieras.</p></div>
       <div class="out ex"><h3>Lo demás te llega como excepción</h3><p>Con qué pasó, qué intentó el sistema, por qué se detuvo y qué opciones tienes. Decides en segundos.</p></div>
@@ -805,7 +835,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
   <div class="wrap">
     <div class="head rv">
       <h2 id="h-casos">Dos sistemas que estamos construyendo hoy.</h2>
-      <p class="sec-lede">Proyectos en curso con nuestros primeros clientes. Por confidencialidad no publicamos sus nombres.</p>
+      <p class="sec-lede">Proyectos en curso con nuestros primeros clientes. Por confidencialidad no publicamos sus nombres. ¿Tienes una firma de servicios profesionales? Mira también lo que construimos en <a href="#nosotros">licitaciones y documentos</a>.</p>
     </div>
     <div class="tabs rv" role="tablist" aria-label="Casos">
       <button class="tab" role="tab" id="t-a" aria-selected="true" aria-controls="c-a">Consultorio médico</button>
@@ -852,6 +882,13 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
         </div>
         <p class="vis-cap">Conversación ilustrativa. No muestra datos de pacientes reales.</p>
       </div>
+      <figure class="shot">
+        <div class="shot-frame">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Torre de control del consultorio</span></div>
+          <img src="assets/torre-agenda.jpg" width="1148" height="744" loading="lazy" decoding="async" alt="Agenda del día en la torre de control: cada cita muestra si está confirmada, si el pago del paciente está pendiente y si tiene excepciones abiertas.">
+        </div>
+        <figcaption class="vis-cap">Captura real del sistema, con pacientes y prepagadas ficticios. Cada cita muestra si está lista para atender, no solo si está agendada.</figcaption>
+      </figure>
     </article>
 
     <article class="case" id="c-b" role="tabpanel" aria-labelledby="t-b" hidden>
@@ -890,6 +927,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
         <p class="vis-cap">Datos ficticios. Cada moneda se muestra por separado, sin sumarlas.</p>
       </div>
     </article>
+    <div class="quotes" id="quotes" hidden></div>
   </div>
 </section>
 
@@ -991,6 +1029,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
         <a class="btn btn-line" href="#agendar" data-book data-offer="Me interesa una propuesta para un sistema a medida.">Solicitar propuesta</a>
       </div>
     </div>
+    <p class="swipe-hint">Desliza para ver los tres pasos.</p>
   </div>
 </section>
 
@@ -1033,8 +1072,8 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
     <div class="head rv"><h2 id="h-faq">Preguntas frecuentes</h2></div>
     <div class="faq rv">
       <details open><summary>¿Tengo que cambiar las herramientas que ya uso?</summary><p>No necesariamente. Empezamos sobre lo que tu equipo ya usa, como WhatsApp, correo, Excel o tu software de agenda, y solo proponemos cambiar algo cuando el diagnóstico muestra que hace falta.</p></details>
-      <details open><summary>¿La IA puede responder cosas que no debe?</summary><p>La IA interpreta lo que llega, pero no decide sola. Toda acción sobre agenda, pagos o datos pasa por reglas que tú apruebas, y lo ambiguo o sensible se escala a una persona.</p></details>
-      <details open><summary>¿Qué pasa con los datos de mi empresa?</summary><p>Construimos y probamos con datos ficticios. Los datos reales solo se usan con tu autorización, se quedan bajo tu control y nunca se guardan en repositorios de código.</p></details>
+      <details><summary>¿La IA puede responder cosas que no debe?</summary><p>La IA interpreta lo que llega, pero no decide sola. Toda acción sobre agenda, pagos o datos pasa por reglas que tú apruebas, y lo ambiguo o sensible se escala a una persona.</p></details>
+      <details><summary>¿Qué pasa con los datos de mi empresa?</summary><p>Construimos y probamos con datos ficticios. Los datos reales solo se usan con tu autorización, se quedan bajo tu control y nunca se guardan en repositorios de código.</p></details>
       <details><summary>¿Cuánto cuesta?</summary><p>El diagnóstico no tiene costo. Lo que construimos se cotiza según el alcance: después del diagnóstico recibes una propuesta con alcance, etapas y precio, y solo pagas si decides construir.</p></details>
       <details><summary>¿Dónde trabajan?</summary><p>Estamos en Bogotá y trabajamos con empresas de toda Colombia y Latinoamérica.</p></details>
       <details><summary>¿De quién son las cuentas y los datos?</summary><p>De tu empresa. Las cuentas de WhatsApp Business, los servidores y las herramientas quedan a tu nombre; nosotros los operamos con acceso de colaborador y te entregamos la documentación.</p></details>
@@ -1056,7 +1095,7 @@ footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area
         <li id="li24"><svg aria-hidden="true"><use href="#ic-check"/></svg>Las sesiones se reservan con mínimo 24 horas de anticipación.</li>
         <li><svg aria-hidden="true"><use href="#ic-check"/></svg>Sin costo y sin compromiso.</li>
       </ul>
-      <p class="scarce"><i aria-hidden="true"></i>Aceptamos como máximo 5 diagnósticos por semana.</p>
+      <p class="trust-note">Cada solicitud la revisa personalmente Juan Camilo.</p>
       <div class="links"><a class="btn btn-line btn-sm wa" data-wa>Escribir por WhatsApp</a></div>
     </div>
     <div class="cal rv" id="cal">
@@ -1125,10 +1164,15 @@ const FORM_ENDPOINT = "https://formsubmit.co/ajax/juanmtgr@gmail.com";
 // Número de WhatsApp con indicativo y sin espacios ni "+", por ejemplo "573001234567". Vacío = se oculta el botón.
 const WHATSAPP_NUMBER = "573214902979";
 // Enlaces de LinkedIn. Vacíos = se ocultan los botones.
-const LINKEDIN_PROFILE_URL = "";
+const LINKEDIN_PROFILE_URL = "https://www.linkedin.com/in/juan-camilo-montenegro/";
 const LINKEDIN_COMPANY_URL = "https://www.linkedin.com/company/ops-x%E2%84%A2/";
 // Foto del fundador, por ejemplo "assets/juan-camilo.jpg". Vacía = se muestra el símbolo de OPS-X.
 const FOUNDER_PHOTO = "";
+// Testimonios reales, solo con autorización del cliente. Ej.: {texto: "…", quien: "Médico especialista, Bogotá"}
+const TESTIMONIOS = [];
+// Medición (gratis). Pega aquí los identificadores cuando crees las cuentas.
+const GA4_ID = "";        // Google Analytics 4, ej. "G-XXXXXXX"
+const META_PIXEL_ID = ""; // Píxel de Meta, ej. "1234567890"
 
 document.body.classList.remove('no-js');
 const $ = (s, r = document) => r.querySelector(s);
@@ -1506,7 +1550,7 @@ $('#contact')?.addEventListener('submit', async e => {
     if (!r.ok || String(j.success) !== 'true') throw new Error('envio');
     f.hidden = true;
     $('#sentMsg').textContent = `Recibimos tu solicitud, ${d.nombre.split(' ')[0]}. Te escribimos a ${d.email} para coordinar la sesión. Si prefieres, también puedes escribirnos directamente:`;
-    show(); try { window.gtag && gtag('event', 'generate_lead'); } catch {}
+    show(); try { window.gtag && gtag('event', 'generate_lead'); window.fbq && fbq('track', 'Lead'); } catch {}
   } catch {
     btn.disabled = false; btn.textContent = 'Enviar solicitud'; mailto();
   }
@@ -1527,6 +1571,20 @@ if (WHATSAPP_NUMBER){
   $$('[data-wa]').forEach(a => { a.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hola, vi la página de OPS-X y quiero un diagnóstico.')}`; a.target = '_blank'; a.rel = 'noopener'; a.classList.add('on'); });
 }
 [['[data-li]', LINKEDIN_PROFILE_URL], ['[data-li-co]', LINKEDIN_COMPANY_URL]].forEach(([q, u]) => { if (u) $$(q).forEach(a => { a.href = u; a.hidden = false; }); });
+if (TESTIMONIOS.length){
+  const q = $('#quotes'); q.hidden = false;
+  TESTIMONIOS.forEach(t => { const f = document.createElement('figure'); f.className = 'quote';
+    const p = document.createElement('p'); p.textContent = `“${t.texto}”`; const c = document.createElement('footer'); c.textContent = t.quien;
+    f.append(p, c); q.append(f); });
+}
+if (GA4_ID){
+  const g = document.createElement('script'); g.async = true; g.src = `https://www.googletagmanager.com/gtag/js?id=${GA4_ID}`; document.head.append(g);
+  window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA4_ID);
+}
+if (META_PIXEL_ID){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+}
 if (FOUNDER_PHOTO){ $('#founderPhoto').innerHTML = `<img src="${FOUNDER_PHOTO}" alt="Juan Camilo Montenegro, fundador de OPS-X" width="200" height="200">`; }
 
 /* ---------- Nav, CTA móvil y apariciones ---------- */
