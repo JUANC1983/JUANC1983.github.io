@@ -1,0 +1,18 @@
+# OPS-X
+
+> OPS-X (Operational Productivity Intelligence System) es una consultoría de automatización con inteligencia artificial en Bogotá, Colombia. Construye sistemas que atienden WhatsApp, agenda, pagos, gastos y documentos dentro de las reglas de cada empresa, y que entregan a una persona solo las excepciones.
+
+- Fundador: Juan Camilo Montenegro, más de 10 años liderando operaciones y ventas; especialista en automatización empresarial, agentes e IA aplicada.
+- Para quién: consultorios y clínicas, firmas de servicios profesionales, grupos empresariales y family offices en Bogotá, Colombia y Latinoamérica.
+- Modelo: diagnóstico operativo sin costo; después, propuesta por escrito con alcance, etapas y precio; construcción por etapas con piloto controlado.
+- Principios: la IA interpreta y las reglas de la empresa deciden; cada acción se verifica; las cuentas y los datos quedan a nombre del cliente.
+- Proyectos en curso (anonimizados): asistente administrativo por WhatsApp para un consultorio médico, conectado a su software clínico, construido y verificado con 580 pruebas automáticas sobre datos ficticios; centro de control de gastos e inversiones para un grupo con clínica y family office, con más de 470 pruebas automáticas y permisos separados por entidad.
+- Producto en desarrollo: OPS-X Medical, para consultorios y clínicas.
+- Experiencia previa: agente de IA que revisaba licitaciones, evaluaba requisitos y preparaba documentos; ecosistema de agentes con roles de empresa para una compañía de alimento para mascotas.
+
+## Páginas
+- [Inicio](https://juanc1983.github.io/): qué hace OPS-X, casos, cómo trabajamos y agendamiento del diagnóstico.
+
+## Contacto
+- Correo: juanmtgr@gmail.com
+- LinkedIn: https://www.linkedin.com/company/ops-x%E2%84%A2/
